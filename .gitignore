@@ -1,0 +1,11 @@
+# Raw and processed data are not committed (re-download from Mendeley)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+.env
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
